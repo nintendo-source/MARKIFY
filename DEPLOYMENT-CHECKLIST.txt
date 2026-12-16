@@ -1,0 +1,15 @@
+MARKIFY DEPLOYMENT CHECKLIST
+
+[ ] Create Supabase project
+[ ] Run supabase/schema.sql in Supabase SQL Editor
+[ ] Replace Supabase URL and public anon/publishable key in config.js
+[ ] Create admin user in Supabase Authentication
+[ ] Insert admin user's UUID into public.admins
+[ ] Push all project files to GitHub main branch
+[ ] Set GitHub Pages source to GitHub Actions
+[ ] Wait for Deploy MARKIFY workflow to pass
+[ ] Open public URL and /admin.html
+[ ] Add categories and products; upload images
+[ ] Set real store name, contact, logo and manual payment instructions
+[ ] Submit and verify a test order
+[ ] Change sample policy text to the business's actual policies
